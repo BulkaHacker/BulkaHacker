@@ -54,9 +54,9 @@ Interested in how systems work, how software is built, and how security can be i
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=BulkaHacker&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8B0000&icon_color=8B0000&text_color=c9d1d9)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BulkaHacker&theme=github_dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BulkaHacker&layout=compact&hide_border=true&bg_color=0d1117&title_color=8B0000&text_color=c9d1d9)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BulkaHacker&theme=github_dark)
 
 </div>
 

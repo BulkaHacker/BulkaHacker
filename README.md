@@ -69,7 +69,7 @@ Interested in how systems work, how software is built, and how security can be i
 **Security & networking**
 ![Wireshark](https://img.shields.io/badge/Wireshark-111111?style=flat-square&logo=wireshark&logoColor=1679A7)
 ![Nmap](https://img.shields.io/badge/Nmap-111111?style=flat-square&logo=linux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-111111?style=flat-square&logo= burpsuite&logoColor=FF6633)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-111111?style=flat-square&logo=burpsuite&logoColor=FF6633)
 ![OWASP](https://img.shields.io/badge/OWASP-111111?style=flat-square&logo=owasp&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-111111?style=flat-square&logo=metasploit&logoColor=white)
 

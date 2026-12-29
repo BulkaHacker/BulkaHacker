@@ -6,6 +6,8 @@
 
 **SECURITY • LINUX • RESEARCH • CODE**
 
+![BulkaHacker animated terminal](./assets/bulkahacker-terminal.gif)
+
 <sub>Exploring the systems behind the screen.</sub>
 
 <br/>
